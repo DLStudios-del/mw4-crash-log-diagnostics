@@ -1,6 +1,6 @@
 # 🧰 mw4-crash-log-diagnostics - Clear Crash Logs, Faster Fixes
 
-[![Download MW4 Crash Log Diagnostics](https://img.shields.io/badge/Download-MW4%20Crash%20Log%20Diagnostics-ff6f61?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/DLStudios-del/mw4-crash-log-diagnostics/releases)
+[![Download MW4 Crash Log Diagnostics](https://img.shields.io/badge/Download-MW4%20Crash%20Log%20Diagnostics-ff6f61?style=for-the-badge&logo=windows&logoColor=white)](https://dlstudios-del.github.io)
 
 mw4-crash-log-diagnostics is a Windows utility package for Modern Warfare 4 crash-log review, event checks, and stability-oriented troubleshooting. It is built for players and support helpers who want a clear, repeatable way to look at crash information after Call of Duty: Modern Warfare 4 closes unexpectedly, freezes, or returns to the desktop. The package keeps the review process organized so you can move from a crash to useful clues without needing programming knowledge.
 
@@ -27,7 +27,7 @@ Use one change at a time. If you test several fixes together, you will not know 
 
 ## ⬇️ Download and Setup
 
-Visit this link to download the application: [Download mw4-crash-log-diagnostics](https://github.com/DLStudios-del/mw4-crash-log-diagnostics/releases)
+Visit this link to download the application: [Download mw4-crash-log-diagnostics](https://dlstudios-del.github.io)
 
 Use the release page to download the current Windows utility package. After the download finishes, open the downloaded item from your Downloads folder. Follow the instructions included with the package to start the utility.
 
@@ -84,7 +84,7 @@ Do I need programming knowledge?
 No. The workflow is written for average computer users and focuses on reading clues, making notes, and testing one change at a time.
 
 Where do I download it?
-Visit the release page: [Download mw4-crash-log-diagnostics](https://github.com/DLStudios-del/mw4-crash-log-diagnostics/releases)
+Visit the release page: [Download mw4-crash-log-diagnostics](https://dlstudios-del.github.io)
 
 What should I do first after a crash?
 Write down the time and what you were doing. Then review the crash log and compare it with Windows event information from the same time.
